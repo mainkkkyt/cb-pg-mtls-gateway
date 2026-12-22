@@ -1,0 +1,10 @@
+# Never commit key material or issued certs
+*.key
+*.crt
+*.csr
+*.pem
+*.b64
+*.srl
+secrets/
+certs/
+clients/
